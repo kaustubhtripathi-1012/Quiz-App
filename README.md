@@ -16,17 +16,19 @@ A 10-question multiple-choice Flutter quiz app on **Flutter & Dart** with live p
 
 ## Screenshots
 
+Sample attempt showing **10 random questions drawn from the 15-question pool** (with shuffled options) followed by the results screen:
+
 <p>
-  <img src="screenshots/question-01.png" width="180" alt="Question 1" />
-  <img src="screenshots/question-02.png" width="180" alt="Question 2" />
-  <img src="screenshots/question-03.png" width="180" alt="Question 3" />
-  <img src="screenshots/question-04.png" width="180" alt="Question 4" />
-  <img src="screenshots/question-05.png" width="180" alt="Question 5" />
-  <img src="screenshots/question-06.png" width="180" alt="Question 6" />
-  <img src="screenshots/question-07.png" width="180" alt="Question 7" />
-  <img src="screenshots/question-08.png" width="180" alt="Question 8" />
-  <img src="screenshots/question-09.png" width="180" alt="Question 9" />
-  <img src="screenshots/question-10.png" width="180" alt="Question 10" />
+  <img src="screenshots/question-01.png" width="180" alt="Random Question 1 of 10" />
+  <img src="screenshots/question-02.png" width="180" alt="Random Question 2 of 10" />
+  <img src="screenshots/question-03.png" width="180" alt="Random Question 3 of 10" />
+  <img src="screenshots/question-04.png" width="180" alt="Random Question 4 of 10" />
+  <img src="screenshots/question-05.png" width="180" alt="Random Question 5 of 10" />
+  <img src="screenshots/question-06.png" width="180" alt="Random Question 6 of 10" />
+  <img src="screenshots/question-07.png" width="180" alt="Random Question 7 of 10" />
+  <img src="screenshots/question-08.png" width="180" alt="Random Question 8 of 10" />
+  <img src="screenshots/question-09.png" width="180" alt="Random Question 9 of 10" />
+  <img src="screenshots/question-10.png" width="180" alt="Random Question 10 of 10" />
   <img src="screenshots/results.png" width="180" alt="Results Screen" />
 </p>
 
